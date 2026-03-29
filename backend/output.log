@@ -1,0 +1,15 @@
+
+> patrol-ai-backend@1.0.0 start
+> node server.js
+
+[dotenv@17.3.1] injecting env (2) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+🧠 AI Engine Initialized: Loaded 12 pattern-matching rules.
+✅ Serving Production Frontend Build
+🚔 PatrolAI Backend running on port 3001
+📡 WebSocket enabled
+👮 6 officers loaded
+📋 3 incidents loaded
+🔌 Client connected: _g6ST_gCAQSM5O8TAAAB
+🔌 Client disconnected: _g6ST_gCAQSM5O8TAAAB
+🔌 Client connected: XWl_OpzRGWxgevHPAAAD
+🔌 Client disconnected: XWl_OpzRGWxgevHPAAAD

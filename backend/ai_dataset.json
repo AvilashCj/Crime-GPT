@@ -1,0 +1,50 @@
+[
+  {
+    "query": "active incidents",
+    "response": "There are 2 active high-priority incidents in the northern district requiring immediate attention. Should I dispatch available officers?"
+  },
+  {
+    "query": "crime",
+    "response": "There are 2 active high-priority incidents in the northern district requiring immediate attention. Should I dispatch available officers?"
+  },
+  {
+    "query": "officer",
+    "response": "We currently have 5 patrol units active, and 2 officers available in reserve for immediate dispatch. Average response time is 4.2 minutes."
+  },
+  {
+    "query": "available",
+    "response": "We currently have 5 patrol units active, and 2 officers available in reserve for immediate dispatch. Average response time is 4.2 minutes."
+  },
+  {
+    "query": "route",
+    "response": "I recommend rerouting Unit 3 to the Central Market, as predictive models show a 15% increase in potential risk there within the next hour."
+  },
+  {
+    "query": "patrol",
+    "response": "I recommend rerouting Unit 3 to the Central Market, as predictive models show a 15% increase in potential risk there within the next hour."
+  },
+  {
+    "query": "hello",
+    "response": "Hello Commissioner. Patrol AI is online and monitoring all city sectors. How can I assist your command today?"
+  },
+  {
+    "query": "hi",
+    "response": "Hello Commissioner. Patrol AI is online and monitoring all city sectors. How can I assist your command today?"
+  },
+  {
+    "query": "अपराध",
+    "response": "मैंने उत्तरी क्षेत्र में अतिरिक्त गश्त इकाइयों की सिफारिश की है, क्योंकि संभावित जोखिम 15% बढ़ गया है।"
+  },
+  {
+    "query": "गश्त",
+    "response": "मैंने उत्तरी क्षेत्र में अतिरिक्त गश्त इकाइयों की सिफारिश की है, क्योंकि संभावित जोखिम 15% बढ़ गया है।"
+  },
+  {
+    "query": "నేరం",
+    "response": "ఉత్తర జిల్లాలో అదనపు గస్తీ యూనిట్లను పంపించమని నేను సిఫార్సు చేస్తున్నాను, ఎందుకంటే ప్రమాదం 15% పెరిగింది."
+  },
+  {
+    "query": "పెట్రోలింగ్",
+    "response": "ఉత్తర జిల్లాలో అదనపు గస్తీ యూనిట్లను పంపించమని నేను సిఫార్సు చేస్తున్నాను, ఎందుకంటే ప్రమాదం 15% పెరిగింది."
+  }
+]

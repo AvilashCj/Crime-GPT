@@ -1,0 +1,24 @@
+services:
+  # Command Center Backend API
+  - type: web
+    name: patrol-ai-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 3001
+      - key: AI_SERVICE_URL
+        value: https://patrol-ai-service.onrender.com
+    rootDir: backend
+
+  # AI Intelligence Service
+  - type: web
+    name: patrol-ai-service
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.0
+    rootDir: ai-service

@@ -1,0 +1,4 @@
+NAME,BADGE NUMBER,RANK,PHONE,CURRENT STATUS,LAT,LNG,AREA,CRIME TYPE,SEVERITY,DESCRIPTION,DATE
+"Inspector Ramu","AP-1122","Inspector","+91-9988776655","on_patrol",14.6819,77.6006,"Anantapur Central","Robbery",5,"Armed robbery near Clock Tower","2026-03-28T10:00:00Z"
+"SI Lakshmi","AP-3344","Sub-Inspector","+91-9988776644","available",14.6900,77.6100,"Old Town Anantapur","Assault",3,"Minor scuffle in market","2026-03-28T11:30:00Z"
+"ASI Venkatesh","AP-5566","ASI","+91-9988776633","on_patrol",14.6700,77.5900,"Gooty Road","Theft",4,"Mobile snatching reported near flyover","2026-03-28T12:15:00Z"
